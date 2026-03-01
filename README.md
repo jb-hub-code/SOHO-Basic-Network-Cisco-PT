@@ -2,7 +2,6 @@ SOHO-Basic-Network-Cisco-Packet-Tracer
 Diseño de una red doméstica en Cisco Packet Tracer
 Título: Red SOHO (Small Office/Home Office).
 
-Descripción
 Recientemente completé el curso de Conceptos Básicos de Redes de Cisco Networking Academy, que forma parte de la ruta de aprendizaje para Analista Junior en Ciberseguridad.
 
 Este proyecto consiste en el diseño de una red doméstica. Aunque el diseño base está inspirado en un recurso externo, apliqué los conocimientos adquiridos en el curso para su implementación, configuración y despliegue funcional.
